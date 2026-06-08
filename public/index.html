@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistant IA — Canaclear</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">🛋️</span>
+        <div>
+          <h1>Canaclear</h1>
+          <p>Assistant de closing en temps réel</p>
+        </div>
+      </div>
+      <div class="kpis">
+        <span class="kpi">Ticket cible <strong>200-250 CHF</strong></span>
+        <button id="reset" class="reset" title="Nouvel appel">Nouvel appel</button>
+      </div>
+    </header>
+
+    <main id="chat" class="chat">
+      <div class="welcome">
+        <h2>Prêt pour le closing 🎯</h2>
+        <p>Décris la situation de l'appel, je te donne la réponse au format
+          <strong>À dire / Pourquoi / Prochaine étape</strong>.</p>
+        <div class="chips">
+          <button class="chip">Le client trouve ça cher</button>
+          <button class="chip">Il veut juste le canapé</button>
+          <button class="chip">Il hésite sur la date</button>
+          <button class="chip">Je suis à l'ouverture, qu'est-ce que je demande ?</button>
+          <button class="chip">Il veut comparer avec un concurrent</button>
+          <button class="chip">Prêt à signer mais veut négocier</button>
+        </div>
+      </div>
+    </main>
+
+    <form id="composer" class="composer">
+      <textarea
+        id="input"
+        rows="1"
+        placeholder="Que se passe-t-il dans l'appel ? (ex. « client trouve ça cher »)"
+        autocomplete="off"
+      ></textarea>
+      <button id="send" type="submit" aria-label="Envoyer">➤</button>
+    </form>
+
+    <script src="app.js"></script>
+  </body>
+</html>
